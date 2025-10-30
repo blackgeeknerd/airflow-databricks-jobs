@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Airflow specific
+airflow.db
+airflow.cfg
+webserver_config.py
+unittests.cfg
+simple_auth_manager_passwords.json.generated
+
+# Airflow logs and temp data
+logs/
+tmp/
+dags/__pycache__/
+plugins/__pycache__/
+include/__pycache__/
+
+# Environment files
+.env
+.env.*
+.venv/
+venv/
+.envrc
+
+# SQLite or other local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials or config
+keys/
+secrets/
+config/
+connections.json
+variables.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Docker / Compose
+docker-compose.override.yml
+.env.docker
