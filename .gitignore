@@ -10,6 +10,8 @@ build/
 
 # Airflow specific
 airflow.db
+airflow.db-shm
+airflow.db-wal
 airflow.cfg
 webserver_config.py
 unittests.cfg
