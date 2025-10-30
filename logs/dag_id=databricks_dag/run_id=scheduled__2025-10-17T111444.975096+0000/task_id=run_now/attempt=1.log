@@ -1,0 +1,10 @@
+{"timestamp":"2025-10-17T11:14:54.196706Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-10-17T11:14:54.317678Z","level":"info","event":"Filling up the DagBag from /mnt/c/Users/HP/Documents/airflow/dags/databricks_dags.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-10-17T11:14:56.194304Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2025-10-17T11:14:56.199239Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2025-10-17T11:14:56.205245Z","level":"info","event":"Current task name:run_now","logger":"task.stdout"}
+{"timestamp":"2025-10-17T11:14:56.206009Z","level":"info","event":"Dag name:databricks_dag","logger":"task.stdout"}
+{"timestamp":"2025-10-17T11:14:58.748135Z","level":"info","event":"Run submitted with run_id: 470905378664416","logger":"airflow.task.operators.airflow.providers.databricks.operators.databricks.DatabricksRunNowOperator","filename":"databricks.py","lineno":89}
+{"timestamp":"2025-10-17T11:15:03.583324Z","level":"info","event":"run_now in run state: {'life_cycle_state': 'QUEUED', 'result_state': '', 'state_message': ''}","logger":"airflow.task.operators.airflow.providers.databricks.operators.databricks.DatabricksRunNowOperator","filename":"databricks.py","lineno":141}
+{"timestamp":"2025-10-17T11:15:03.583565Z","level":"info","event":"View run status, Spark UI, and logs at https://dbc-d16fbfa7-d7ac.cloud.databricks.com/?o=1650204632256800#job/55458199299080/run/470905378664416","logger":"airflow.task.operators.airflow.providers.databricks.operators.databricks.DatabricksRunNowOperator","filename":"databricks.py","lineno":142}
+{"timestamp":"2025-10-17T11:15:03.583635Z","level":"info","event":"Sleeping for 30 seconds.","logger":"airflow.task.operators.airflow.providers.databricks.operators.databricks.DatabricksRunNowOperator","filename":"databricks.py","lineno":143}
